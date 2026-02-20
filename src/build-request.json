@@ -1,0 +1,138 @@
+{
+  "kind": "build_request",
+  "title": "Create AdSense account management application",
+  "projectName": "AdSense Manager",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model to store AdSense account information including account ID, publisher ID, account name, email, status, and creation date",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "AdSense account data structure is defined in Motoko",
+        "Accounts can be stored and retrieved from stable storage",
+        "Each account has a unique identifier"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement backend methods to add new AdSense accounts, retrieve all accounts, retrieve a single account by ID, update account information, and delete accounts",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "CRUD operations are available for AdSense accounts",
+        "Methods return appropriate success/error responses",
+        "Data persists across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a form interface to add new AdSense accounts with fields for account name, publisher ID, email, and optional notes",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes validation for required fields",
+        "Form includes proper input types for each field",
+        "Success message is displayed after successful account creation",
+        "Form resets after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build a dashboard view that displays all AdSense accounts in a clean, organized layout with account name, publisher ID, email, status, and creation date visible for each account",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Accounts are displayed in a card or table layout",
+        "Each account shows key information at a glance",
+        "Empty state is shown when no accounts exist",
+        "Loading states are implemented"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add functionality to view detailed information for individual AdSense accounts and edit account details",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can click on an account to view full details",
+        "Edit functionality allows updating account information",
+        "Changes are saved to the backend",
+        "Confirmation is shown after successful updates"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement delete functionality with confirmation dialog to remove AdSense accounts",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Delete button is available for each account",
+        "Confirmation dialog prevents accidental deletion",
+        "Account is removed from display after successful deletion",
+        "Appropriate feedback is shown to the user"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Design a professional, modern visual theme with warm earthy tones (terracotta, sage green, cream) and clean typography that conveys trust and organization for financial account management",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent color palette is applied throughout the application",
+        "Typography hierarchy enhances readability",
+        "Layout promotes clear organization of account information",
+        "Visual design conveys professionalism suitable for AdSense management"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use single-actor Motoko architecture for backend",
+    "Do not modify immutable frontend paths including useInternetIdentity hooks and UI components",
+    "Use React Query for data fetching and state management"
+  ],
+  "nonGoals": [
+    "Integration with actual Google AdSense API",
+    "Real-time earnings tracking or analytics",
+    "Payment processing or withdrawal features",
+    "Multi-user authentication beyond Internet Identity",
+    "Email notifications",
+    "Export functionality for account data"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional hero banner illustration showing organized financial documents and digital accounts with warm earthy color scheme (hero-banner.dim_1200x400.png)",
+      "Simple icon representing AdSense or advertising accounts in terracotta color (adsense-icon.dim_64x64.png)"
+    ],
+    "edits": []
+  }
+}

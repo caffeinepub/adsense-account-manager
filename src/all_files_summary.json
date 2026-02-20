@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko actor implementing CRUD operations for AdSense accounts with in-memory Map storage, including addAccount, getAccount, getAllAccounts, updateAccount, and deleteAccount functions.",
+  "feature_evidence.json": "Feature evidence report documenting five implemented features: add account form, dashboard view, account detail/edit, delete functionality, and professional visual theme with warm earthy tones.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files including components, pages, hooks, and styling configuration with descriptions of their functionality.",
+  "frontend/index.css": "Tailwind CSS base styles with custom CSS variables defining OKLCH color system for light and dark modes, including warm earthy tones for the application theme.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the AdSense Account Manager application.",
+  "frontend/src/App.tsx": "Root application component configuring TanStack Router with routes for dashboard, add account, and account detail pages, wrapped with ThemeProvider and Toaster for notifications.",
+  "frontend/src/components/AccountCard.tsx": "Card component displaying AdSense account summary with status badge, publisher ID, email, creation date, view details button, and integrated delete dialog.",
+  "frontend/src/components/AddAccountForm.tsx": "Form component for creating new AdSense accounts with validation, status selection dropdown, and toast notifications for success/error feedback.",
+  "frontend/src/components/DeleteAccountDialog.tsx": "Reusable alert dialog component for confirming account deletion with loading state, customizable trigger, and optional success callback.",
+  "frontend/src/components/Layout.tsx": "Main layout component providing header with logo and navigation (Dashboard, Add Account buttons), main content area, and footer with branding and caffeine.ai attribution.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages the backend actor instance based on Internet Identity authentication state, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context and hooks for login/logout functionality using DFINITY's AuthClient, managing identity state and delegation validation.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for CRUD operations on AdSense accounts (getAllAccounts, getAccount, addAccount, updateAccount, deleteAccount) with automatic cache invalidation.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom warm earthy color palette (terracotta primary, sage green secondary) defined for both light and dark modes using CSS custom properties.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query client and Internet Identity provider, then renders the root App component.",
+  "frontend/src/pages/AccountDetail.tsx": "Account detail page displaying individual AdSense account information with inline editing capability, save/cancel actions, and delete functionality with navigation back to dashboard.",
+  "frontend/src/pages/AddAccount.tsx": "Simple page wrapper that renders the AddAccountForm component with a header describing the purpose of adding a new AdSense account.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard page displaying a hero banner and grid of AdSense account cards, with loading states and empty state prompting users to add their first account.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration file defining custom color palettes (terracotta, sage, cream) using OKLCH color space, container settings, and extended theme tokens for a design system with dark mode support.",
+  "project_state.json": "Project state file tracking the AdSense Account Manager application with completed frontend features (form, dashboard, view/edit, delete) and pending backend requirements for data storage and API methods."
+}

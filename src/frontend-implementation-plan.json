@@ -1,0 +1,147 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "AdSense Manager Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-3",
+      "summary": "Create form interface to add new AdSense accounts",
+      "acceptanceCriteria": [
+        "Form includes validation for required fields",
+        "Form includes proper input types for each field",
+        "Success message is displayed after successful account creation",
+        "Form resets after successful submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AddAccountForm.tsx",
+          "operation": "create",
+          "description": "Create a form component for adding new AdSense accounts with fields for account name, publisher ID, email, and optional notes. Include validation for required fields using React Hook Form or native validation. Display success messages using shadcn-ui toast component. Reset form after successful submission. Use React Query mutation to call backend addAccount method."
+        },
+        {
+          "path": "frontend/src/pages/AddAccount.tsx",
+          "operation": "create",
+          "description": "Create a page component that renders the AddAccountForm component with appropriate layout and heading."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /add-account that renders the AddAccount page component. Wire the new page into the routing configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build dashboard view displaying all AdSense accounts",
+      "acceptanceCriteria": [
+        "Accounts are displayed in a card or table layout",
+        "Each account shows key information at a glance",
+        "Empty state is shown when no accounts exist",
+        "Loading states are implemented"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AccountCard.tsx",
+          "operation": "create",
+          "description": "Create a card component using shadcn-ui Card to display individual AdSense account information including account name, publisher ID, email, status, and creation date. Format the creation date for readability."
+        },
+        {
+          "path": "frontend/src/pages/Dashboard.tsx",
+          "operation": "create",
+          "description": "Create the main dashboard page that uses React Query to fetch all accounts via getAllAccounts backend method. Display accounts in a grid layout using AccountCard components. Show loading state while fetching. Display empty state message when no accounts exist. Include the hero banner image from frontend/public/assets/generated/hero-banner.dim_1200x400.png at the top of the dashboard."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /dashboard that renders the Dashboard page component. Set this as the default route or home page. Wire the dashboard into the navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add functionality to view and edit individual account details",
+      "acceptanceCriteria": [
+        "Users can click on an account to view full details",
+        "Edit functionality allows updating account information",
+        "Changes are saved to the backend",
+        "Confirmation is shown after successful updates"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AccountDetail.tsx",
+          "operation": "create",
+          "description": "Create a detail page that fetches a single account by ID using getAccount backend method via React Query. Display all account information with an edit mode toggle. In edit mode, show editable fields for account name, publisher ID, email, status, and notes. Use React Query mutation to call updateAccount backend method. Show confirmation message after successful update using shadcn-ui toast."
+        },
+        {
+          "path": "frontend/src/components/AccountCard.tsx",
+          "operation": "modify",
+          "description": "Add click handler or link to navigate to /account/:id detail page when user clicks on the card."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /account/:id that renders the AccountDetail page component with dynamic account ID parameter."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement delete functionality with confirmation dialog",
+      "acceptanceCriteria": [
+        "Delete button is available for each account",
+        "Confirmation dialog prevents accidental deletion",
+        "Account is removed from display after successful deletion",
+        "Appropriate feedback is shown to the user"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/DeleteAccountDialog.tsx",
+          "operation": "create",
+          "description": "Create a confirmation dialog component using shadcn-ui AlertDialog that prompts user to confirm account deletion. Include account name in the confirmation message. Use React Query mutation to call deleteAccount backend method. Show success message after deletion and invalidate the accounts query to refresh the list."
+        },
+        {
+          "path": "frontend/src/components/AccountCard.tsx",
+          "operation": "modify",
+          "description": "Add a delete button to the AccountCard component that triggers the DeleteAccountDialog. Pass the account ID to the dialog."
+        },
+        {
+          "path": "frontend/src/pages/AccountDetail.tsx",
+          "operation": "modify",
+          "description": "Add a delete button to the detail page that triggers the DeleteAccountDialog. After successful deletion, navigate back to the dashboard."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Design professional visual theme with warm earthy tones",
+      "acceptanceCriteria": [
+        "Consistent color palette is applied throughout the application",
+        "Typography hierarchy enhances readability",
+        "Layout promotes clear organization of account information",
+        "Visual design conveys professionalism suitable for AdSense management"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the global stylesheet to define custom CSS variables for the warm earthy color palette including terracotta, sage green, and cream tones. Apply these colors to shadcn-ui theme variables. Set professional typography using clear font hierarchy with appropriate weights and sizes for headings, body text, and labels."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind configuration to include custom colors for terracotta, sage green, and cream in the theme palette. Configure typography plugin settings if needed for enhanced readability."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a layout component that wraps all pages with consistent navigation, header with the AdSense icon from frontend/public/assets/generated/adsense-icon.dim_64x64.png, and footer. Apply the warm color scheme to the header and navigation elements. Include links to dashboard and add account pages."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all routes with the Layout component to apply consistent styling and navigation across the application."
+        }
+      ]
+    }
+  ]
+}

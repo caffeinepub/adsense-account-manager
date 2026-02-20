@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website for managing AdSense accounts - React-based application with interface for adding and organizing AdSense account information",
+  "architectural_notes": [
+    "React-based web application"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional hero banner illustration showing organized financial documents and digital accounts with warm earthy color scheme (hero-banner.dim_1200x400.png)\n- Simple icon representing AdSense or advertising accounts in terracotta color (adsense-icon.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-form-interface-to-add-new-adsense-accounts-with-fields-for-account-name-publisher-id-email-and-optional-notes",
+      "title": "Create a form interface to add new AdSense accounts with fields for account name, publisher ID, email, and optional notes",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-dashboard-view-that-displays-all-adsense-accounts-in-a-clean-organized-layout-with-account-name-publisher-id-email-status-and-creation-date-visible-for-each-account",
+      "title": "Build a dashboard view that displays all AdSense accounts in a clean, organized layout with account name, publisher ID, email, status, and creation date visible for each account",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-functionality-to-view-detailed-information-for-individual-adsense-accounts-and-edit-account-details",
+      "title": "Add functionality to view detailed information for individual AdSense accounts and edit account details",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-delete-functionality-with-confirmation-dialog-to-remove-adsense-accounts",
+      "title": "Implement delete functionality with confirmation dialog to remove AdSense accounts",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-modern-visual-theme-with-warm-earthy-tones-terracotta-sage-green-cream-and-clean-typography-that-conveys-trust-and-organization-for-financial-account-management",
+      "title": "Design a professional, modern visual theme with warm earthy tones (terracotta, sage green, cream) and clean typography that conveys trust and organization for financial account management",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add AdSense account management interface",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Display and organize AdSense accounts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create a backend data model to store AdSense account information including account ID, publisher ID, account name, email, status, and creation date",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Implement backend methods to add new AdSense accounts, retrieve all accounts, retrieve a single account by ID, update account information, and delete accounts",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AdSense Account Manager",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

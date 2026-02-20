@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for dashboard, add account, and account detail pages, wrapped with ThemeProvider and Toaster for notifications.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including fetching all accounts, single account, and mutations for add, update, and delete operations with automatic cache invalidation.",
+  "frontend/src/components/Layout.tsx": "Application layout component with header containing logo and navigation, main content area, and footer with attribution link to caffeine.ai.",
+  "frontend/src/pages/Dashboard.tsx": "Dashboard page displaying hero banner and grid of AdSense account cards with loading states and empty state for when no accounts exist.",
+  "frontend/src/pages/AddAccount.tsx": "Page wrapper for the add account form with heading and description.",
+  "frontend/src/pages/AccountDetail.tsx": "Detailed account view page with edit mode, displaying all account information, supporting inline editing, and including delete functionality.",
+  "frontend/src/components/AddAccountForm.tsx": "Form component for adding new AdSense accounts with validation, status selection, and success/error handling using toast notifications.",
+  "frontend/src/components/AccountCard.tsx": "Card component displaying individual AdSense account summary with status badge, publisher ID, email, creation date, and action buttons for viewing details and deletion.",
+  "frontend/src/components/DeleteAccountDialog.tsx": "Reusable alert dialog component for confirming account deletion with loading state and success/error handling.",
+  "frontend/src/index.css": "Global styles with warm earthy OKLCH color system featuring terracotta, sage green, and cream tones for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom terracotta, sage, and cream color palettes, custom fonts (Inter and Lexend), and enhanced border radius and shadow utilities."
+}
